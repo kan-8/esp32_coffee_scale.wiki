@@ -22,6 +22,17 @@ IDE：VSCode
 * micropython プロジェクトマネジメントインストール
   > https://visualstudio.microsoft.com/ja/visual-cpp-build-tools/  
   > pip install micropy-cli
+  > micropy stubs search esp32  
+  > micropy stubs add esp32-micropython-1.15.0  
+
+## プロジェクト作成
+* 作業したいディレクトリへ移動しプロジェクト作成
+  > micropy init  
+  > すべて選択
+* VSCodeで開く
+  > pymakr.confのaddressをCOM1など変更
+
+
 
 ## 参考サイト
 * https://kokensha.xyz/electronics/try-micropython-on-esp32/
