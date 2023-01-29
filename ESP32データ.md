@@ -39,6 +39,20 @@ display.show()
 
 ## ロードセル
 ロードセル用ADC＋アンプ HX711を使う  →  [amazon](https://www.amazon.co.jp/gp/product/B014VVPYUE/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)  
-5V前提の実装になっているので、ESP32と同じ3.3Vで動作できるようにする  
-[データシート](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf)  
- * 
+5V前提の実装になっているので、ESP32と同じ3.3Vで動作できるようにする  →  [データシート](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf)  
+ * 電源電圧をESP32と同じにするが、VAVDDが電源電圧より100mV低くしないといけない
+> Power Supply Options
+> Digital power supply (DVDD) should be the
+> same power supply as the MCU power supply.
+> When using internal analog supply regulator,
+> the dropout voltage of the regulator depends on
+> the external transistor used. The output voltage is
+> equal to **VAVDD=VBG*(R1+R2)/ R2** (Fig. 1). **This
+> voltage should be designed with a minimum of
+> 100mV below VSUP voltage. **
+ * VBG=1.25V固定、基盤の抵抗を見るとR1=20k(203)、R2=8.2k(822)なのでR1の抵抗の上から並列で30k(303)をつけてR1=12kにする
+  > 変更前VAVDD = 1.25 * (20k+8.2k) / 8.2k = 4.29V  
+  > 変更後VAVDD = 1.25 * (12k+8.2k) / 8.2k = 3.07V  
+
+ ** どうも**VAVDD=VBG*(R1+R2)/ R1**となってるデータシートもある？こちらだと変えなくてもよいが多分データシートが間違い
+  > 変更前VAVDD = 1.25 * (20k+8.2k) / 20k = 1.76V  
