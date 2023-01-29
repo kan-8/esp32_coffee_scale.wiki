@@ -23,7 +23,7 @@ OLEDコントローラーはSSD1306
   > https://github.com/peterhinch/micropython-micro-gui/blob/main/gui/fonts/arial10.py  
   > https://github.com/peterhinch/micropython-micro-gui/blob/main/gui/fonts/courier20.py
  * 制御プログラム
-```
+```python
 from machine import Pin, I2C 
 import ssd1306
 from writer import Writer
@@ -36,3 +36,9 @@ Writer.set_textpos(display, 16, 0)
 wri.printstring(text)
 display.show()
 ```
+
+## ロードセル
+ロードセル用ADC＋アンプ HX711を使う  →  [amazon](https://www.amazon.co.jp/gp/product/B014VVPYUE/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)  
+5V前提の実装になっているので、ESP32と同じ3.3Vで動作できるようにする  
+[データシート](https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/hx711_english.pdf)  
+ * 
