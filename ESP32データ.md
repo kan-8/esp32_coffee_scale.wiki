@@ -47,9 +47,9 @@ display.show()
 > When using internal analog supply regulator,
 > the dropout voltage of the regulator depends on
 > the external transistor used. The output voltage is
-> equal to **VAVDD=VBG*(R1+R2)/ R2** (Fig. 1). **This
+> equal to VAVDD=VBG*(R1+R2)/ R2 (Fig. 1). This
 > voltage should be designed with a minimum of
-> 100mV below VSUP voltage. **
+> 100mV below VSUP voltage. 
  * VBG=1.25V固定、基盤の抵抗を見るとR1=20k(203)、R2=8.2k(822)なのでR1の抵抗の上から並列で30k(303)をつけてR1=12kにする
   > 変更前VAVDD = 1.25 * (20k+8.2k) / 8.2k = 4.29V  
   > 変更後VAVDD = 1.25 * (12k+8.2k) / 8.2k = 3.07V  
