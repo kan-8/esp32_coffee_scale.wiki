@@ -53,6 +53,10 @@ display.show()
  * VBG=1.25V固定、基盤の抵抗を見るとR1=20k(203)、R2=8.2k(822)なのでR1の抵抗の上から並列で30k(303)をつけてR1=12kにする
   > 変更前VAVDD = 1.25 * (20k+8.2k) / 8.2k = 4.29V  
   > 変更後VAVDD = 1.25 * (12k+8.2k) / 8.2k = 3.07V  
-
  * VAVDD=VBG*(R1+R2)/ R1となってるデータシートもある？こちらだと変えなくてもよいが多分データシートが間違い
   > 変更前VAVDD = 1.25 * (20k+8.2k) / 20k = 1.76V  
+
+![41uer1UlxCL _AC_](https://user-images.githubusercontent.com/92978713/215314837-b2001438-bdef-47d3-8359-d410194aeebf.jpg)
+![61Lf-hrv13L _AC_SL1500_](https://user-images.githubusercontent.com/92978713/215314846-27b416ee-50d6-4c83-ad98-938c09f4ce88.jpg)
+![41Pkynxz61L _AC_](https://user-images.githubusercontent.com/92978713/215314857-147a8605-b084-46d9-8d8e-6f8666297ddc.jpg)
+
