@@ -18,6 +18,8 @@ IDE：VSCode
 * シリアル接続確認
 
 ## VSCode設定
+* Node.js
+  > https://nodejs.org/en/download/  
 * 拡張機能pymakrインストール
 * micropython プロジェクトマネジメントインストール
   > https://visualstudio.microsoft.com/ja/visual-cpp-build-tools/  
